@@ -1,1 +1,123 @@
-ewogInBhZ2VfbmFtZSI6ICLYry4g2K7Yp9mE2K8g2KfZhNit2YbYt9mI2LEg4oCiIERyLiBLaGFsZWQgRWxoYW50b3IiLAogInBhZ2VfaWQiOiAiMTExMzg0NTkzODE5NDg2IiwKICJzeW5jZWRfYXQiOiAi2KfZhNin2KvZhtmK2YYgMzAg2YbZiNmB2YXYqNixIDIwMjYg4oCUIDE3OjUyINio2KrZiNmC2YrYqiDYp9mE2YLYp9mH2LHYqSIsCiAic291cmNlX3N5bmNlZF9hdCI6ICIyMDI2LTExLTMwVDE1OjUyOjA0LjI0NDg4NCswMDowMCIsCiAid2luZG93X2xhYmVsIjogItii2K7YsSAyOCDZitmI2YUgKDIwMjYtMTEtMDIg4oCTIDIwMjYtMTEtMjkpIiwKICJrcGlzIjogWwogIFsKICAgItil2KzZhdin2YTZiiDYp9mE2YXYqtin2KjYudmK2YYiLAogICAiOTMxMiIsCiAgICLZhNmC2LfYqSDYrdin2YTZitipIgogIF0sCiAgWwogICAi2KfZhNmF2LTYp9mH2K/Yp9iqIiwKICAgItmj2aDZpiDYo9mE2YEiLAogICAiKCs4NCUpIgogIF0sCiAgWwogICAi2YXYtNin2YfYr9mI2YYg2YHYsdmK2K/ZiNmGIiwKICAgItmh2anZpiDYo9mE2YEiLAogICAiKCsxMDAlKSIKICBdLAogIFsKICAgItin2YTYqtmB2KfYudmEINi02KfZhdmEINin2YTZhtmC2LHYp9iqIiwKICAgIjgsMDAzIiwKICAgIigrODklKSIKICBdLAogIFsKICAgItmF2KrYp9io2LnZiNmGINis2K/YryIsCiAgICIzLDIwNiIsCiAgICIoKzE0MSUpIgogIF0sCiAgWwogICAi2LXYp9mB2Yog2KfZhNmF2KrYp9io2LnZitmGIiwKICAgIjMsMTAyIiwKICAgIigrMTM4JSkiCiAgXSwKICBbCiAgICLYstmK2KfYsdin2Kog2KfZhNio2LHZiNmB2KfZitmEIiwKICAgIjMsOTkzIiwKICAgIigrMzglKSIKICBdLAogIFsKICAgItmF2K3YqtmI2Ykg2YXZhti02YjYsSIsCiAgICIyOCIsCiAgICIoKzEyJSkiCiAgXQogXSwKICJwb3N0cyI6IFsKICBbCiAgICLZgtio2YQg2YXYpyDYqtio2K/Yo9mKINix2K3ZhNipINin2YTYrdmC2YYg2KfZhNmF2KzZh9ix2YrigKYg2YTYp9iy2YUg2KrZg9mI2YbZiiDZgdin2YfZhdipINil2YbYqtmQINiv2KfYrtmE2Kkg2LnZhNmJINil2YrZhyHinIvinIvinIvinIsgICDYudi02KfZhuKApiIsCiAgICLYp9mE2LPYqNiqIDI4INmG2YjZgdmF2KjYsSDigJQgMjE6MzgiLAogICAxNjI0LAogICAxNCwKICAgMAogIF0sCiAgWwogICAi4pqg77iPINin2YTYr9mI2LHZhyDYutin2KjYqiDZiNin2K7Yqtio2KfYsSDYp9mE2K3ZhdmEINil2YrYrNin2KjZiiAg2YjZgdmJINi52YbYr9mDINij2YTZhSDZgdmKINmG2KfYrdmK2Kkg2YjYp9it2K/Yqdif4oGJ77iP4oGJ77iP4oGJ77iP4oGJ77iP4oGJ77iP4oGJ77iPINmI2LPigKYiLAogICAi2KfZhNiu2YXZitizIDI2INmG2YjZgdmF2KjYsSDigJQgMTg6MjciLAogICAyMjkyLAogICAxMywKICAgMAogIF0sCiAgWwogICAi2KPYrNmG2Kkg2YXZhdiq2KfYstip4oCmINmI2KfZhNit2YLZhiDYp9mE2YXYrNmH2LHZiiDYqNmK2YHYtNmE2J8hIPCfmLMg2LfYqCDZh9mEINmB2YPYsdiq2Yog2KXZhiDYp9mE2YXYtNmD2YTYqSDZhdmF2YPZhiDYqtmD2YjZhiDZgdmKINmF2YPYp9mGINmF4oCmIiwKICAgItin2YTYo9ix2KjYudin2KEgMjUg2YbZiNmB2YXYqNixIOKAlCAyMTozMSIsCiAgIDM3NjAsCiAgIDQxLAogICA0CiAgXSwKICBbCiAgICLYp9mE2K/ZiNix2Kkg2KfZhNi02YfYsdmK2Kkg2KjYr9ij2Kog2KrZgtmEINiu2KfZhNi1INij2Ygg2KrZitis2Yog2YHZiiDYtdmI2LHZhyDZhtmC2Lcg2K7ZgdmK2YHZhy4uLi4g2KPZiCDYrdiq2Yog2YXYudiv2KrYtCDYqNiq2YbYstmEINiu2KfigKYiLAogICAi2KfZhNin2KvZhtmK2YYgMjMg2YbZiNmB2YXYqNixIOKAlCAyMToxMiIsCiAgIDk0ODMsCiAgIDEwNywKICAgOQogIF0sCiAgWwogICAi2LnZhtiv2YMg2YTZitmB2Kkg2YHZiiDYp9mE2LHYrdmF2J8g2YXYtCDZhdi52YbZiSDZg9iv2Ycg2KXZhtmDINmF2K3Yqtin2KzYqSDYudmF2YTZitipISDwn5GAICDZg9iq2YrYsSDZhdmGINin2YTYs9mK2K/Yp9iqINij2YjZhCDZhdinINmK2LPZhdi54oCmIiwKICAgItin2YTYrNmF2LnYqSAyMCDZhtmI2YHZhdio2LEg4oCUIDE5OjIyIiwKICAgMTcyMiwKICAgMjEsCiAgIDAKICBdLAogIFsKICAgItmE2Ygg2YjZhNiv2KrZiiDZgtmK2LXYsdmKINij2YjZhCDZhdix2Kkg2YfZhCDZhdi52YbZiSDZg9iv2Ycg2KXZhiDZg9mEINmI2YTYp9iv2KfYqtmDINio2LnYryDZg9iv2Ycg2YTYp9iy2YUg2KrZg9mI2YYg2YLZiti12LHZitifINmI2YTYpyDZhdmF4oCmIiwKICAgItin2YTYp9ir2YbZitmGIDE2INmG2YjZgdmF2KjYsSDigJQgMjM6MTkiLAogICAyNjQ1LAogICAxOCwKICAgMQogIF0sCiAgWwogICAi4pyo4pyo2YfZhCDZhdmF2YPZhiDZhtit2LPZkdmGINis2YjYr9ipINin2YTYqNmI2YrYttin2Kog2K3YqtmJINmE2Ygg2KfZhNi52YXYsSDYqNmK2KPYq9ixINi52YTZitmH2KfYnyDigYnvuI/igYnvuI/igYnvuI/igYnvuI/wn6SU8J+Rh/CfkYfwn5GH8J+Rh/CfkYfwn5GH8J+Rh/CfkYfwn5GH8J+Rh/CfkYcgICDYp+KApiIsCiAgICLYp9mE2LPYqNiqIDE0INmG2YjZgdmF2KjYsSDigJQgMTg6MzEiLAogICA5NTY0LAogICAxNDIsCiAgIDgKICBdLAogIFsKICAgItmF2LQg2YPZhCDYo9mE2YUg2K/ZiNix2Kkg2LTZh9ix2YrYqSDYt9io2YrYudmK4oCmINmI2YXYtCDZg9mEINmI2KzYuSDZhNin2LLZhSDYqtiq2LnYp9mK2LTZiiDZhdi52KfZh+Kci+Kci+Kci+Kci+Kci+KciyAgINmB2Yog2LPYqtin2Kog2YPZhCDYtNmH2LEg4oCmIiwKICAgItin2YTYo9ix2KjYudin2KEgMTEg2YbZiNmB2YXYqNixIOKAlCAxOTo0OCIsCiAgIDkxODk0LAogICAyNjI2LAogICAxNzYKICBdLAogIFsKICAgIvCfmqgg2YTZiCDZgdin2YPYsdipINil2YYg2KfZhNiq2KjZiNmK2LYg2YTYp9iy2YUg2YrYrdi12YQg2YrZiNmFIDE0INmF2YYg2KfZhNiv2YjYsdip2J8g2K7ZhNmKINio2KfZhNmD4oCmINin2YTZhdi52YTZiNmF2Kkg2K/ZiiDZhdmF2YPZhiDYqtiu2YTigKYiLAogICAi2KfZhNin2KvZhtmK2YYgOSDZhtmI2YHZhdio2LEg4oCUIDE3OjI5IiwKICAgNjcyMzgsCiAgIDExODUsCiAgIDIxMwogIF0sCiAgWwogICAi2YfZhCDZg9mEINit2KfZhNipINi52YbYr9mH2Kcg2KrYo9iu2LEg2YHZiiDYp9mE2K3ZhdmEINmE2KfYstmFINiq2LnZhdmEINmF2YbYuNin2LEg2KzYsdin2K3ZiiDigYnvuI/igYnvuI/igYnvuI/igYnvuI8gINij2K3Zitin2YbYpyDZgdmKINix2K3ZhNmHINio2K3igKYiLAogICAi2KfZhNis2YXYudipIDYg2YbZiNmB2YXYqNixIOKAlCAyMDo0NCIsCiAgIDY5OTQsCiAgIDg2LAogICA3CiAgXQogXSwKICJ2ZXJzaW9uIjogMjAsCiAiZ2VuZXJhdGVkX2F0IjogIjIwMjYtMTEtMzBUMTc6NTI6NTYuNzYzNTQ3KzAyOjAwIgp9
+{
+ "page_name": "د. خالد الحنطور • Dr. Khaled Elhantor",
+ "page_id": "111384593819486",
+ "synced_at": "الاثنين 30 نوفمبر 2026 — 18:05 بتوقيت القاهرة",
+ "source_synced_at": "2026-11-30T16:04:46.424440+00:00",
+ "window_label": "آخر 28 يوم (2026-11-02 – 2026-11-29)",
+ "kpis": [
+  [
+   "إجمالي المتابعين",
+   "9312",
+   "لقطة حالية"
+  ],
+  [
+   "المشاهدات",
+   "٣٠٦ ألف",
+   "(+84%)"
+  ],
+  [
+   "مشاهدون فريدون",
+   "١٩٦ ألف",
+   "(+100%)"
+  ],
+  [
+   "التفاعل شامل النقرات",
+   "8,003",
+   "(+89%)"
+  ],
+  [
+   "متابعون جدد",
+   "3,206",
+   "(+141%)"
+  ],
+  [
+   "صافي المتابعين",
+   "3,102",
+   "(+138%)"
+  ],
+  [
+   "زيارات البروفايل",
+   "3,993",
+   "(+38%)"
+  ],
+  [
+   "محتوى منشور",
+   "28",
+   "(+12%)"
+  ]
+ ],
+ "posts": [
+  [
+   "قبل ما تبدأي رحلة الحقن المجهري… لازم تكوني فاهمة إنتِ داخلة على إيه!✋✋✋✋   عشان…",
+   "السبت 28 نوفمبر — 21:38",
+   1625,
+   14,
+   0
+  ],
+  [
+   "⚠️ الدوره غابت واختبار الحمل إيجابي  وفى عندك ألم في ناحية واحدة؟⁉️⁉️⁉️⁉️⁉️⁉️ وس…",
+   "الخميس 26 نوفمبر — 18:27",
+   2293,
+   13,
+   0
+  ],
+  [
+   "أجنة ممتازة… والحقن المجهري بيفشل؟! 😳 طب هل فكرتي إن المشكلة ممكن تكون في مكان م…",
+   "الأربعاء 25 نوفمبر — 21:31",
+   3761,
+   41,
+   4
+  ],
+  [
+   "الدورة الشهرية بدأت تقل خالص أو تيجي في صوره نقط خفيفه.... أو حتي معدتش بتنزل خا…",
+   "الاثنين 23 نوفمبر — 21:12",
+   9484,
+   108,
+   9
+  ],
+  [
+   "عندك ليفة في الرحم؟ مش معنى كده إنك محتاجة عملية! 👀  كتير من السيدات أول ما يسمع…",
+   "الجمعة 20 نوفمبر — 19:22",
+   1723,
+   21,
+   0
+  ],
+  [
+   "لو ولدتي قيصري أول مرة هل معنى كده إن كل ولاداتك بعد كده لازم تكون قيصري؟ ولا مم…",
+   "الاثنين 16 نوفمبر — 23:19",
+   2646,
+   18,
+   1
+  ],
+  [
+   "✨✨هل ممكن نحسّن جودة البويضات حتى لو العمر بيأثر عليها؟ ⁉️⁉️⁉️⁉️🤔👇👇👇👇👇👇👇👇👇👇👇   ا…",
+   "السبت 14 نوفمبر — 18:31",
+   9565,
+   142,
+   8
+  ],
+  [
+   "مش كل ألم دورة شهرية طبيعي… ومش كل وجع لازم تتعايشي معاه✋✋✋✋✋✋   في ستات كل شهر …",
+   "الأربعاء 11 نوفمبر — 19:48",
+   91908,
+   2625,
+   176
+  ],
+  [
+   "🚨 لو فاكرة إن التبويض لازم يحصل يوم 14 من الدورة؟ خلي بالك… المعلومة دي ممكن تخل…",
+   "الاثنين 9 نوفمبر — 17:29",
+   67280,
+   1188,
+   213
+  ],
+  [
+   "هل كل حالة عندها تأخر في الحمل لازم تعمل منظار جراحي ⁉️⁉️⁉️⁉️  أحيانا في رحله بح…",
+   "الجمعة 6 نوفمبر — 20:44",
+   6997,
+   86,
+   7
+  ]
+ ],
+ "version": 21,
+ "generated_at": "2026-11-30T18:05:36.204820+02:00"
+}
