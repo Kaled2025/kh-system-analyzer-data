@@ -1,1 +1,345 @@
-ewogImdhcHMiOiBbCiAgIsKr2KjZg9in2YXYn8K7INij2LnZhNmJINiz2KTYp9mEINi52YbYryDYp9mE2KzZhdmK2Lkg2YjYp9mE2YPZhCDZitix2K8gwqvYrtin2LXCuyDigJQg2LPZhNiz2YTYqSDYqti52YTZitmF2YrYqSDYudmGINmF2K3Yr9iv2KfYqiDYp9mE2KrZg9mE2YHYqSDYqtin2K7YryDYp9mE2YbZitipINmD2YTZh9inIiwKICAi2KXZhtiz2KrYrNix2KfZhSDZhdmH2YXZhCDYudmG2K8g2YPZhCDYp9mE2YPYqNin2LEgKDlL4oCTMjJLINix2LrZhSDZhdim2KfYqiDYp9mE2KLZhNin2YEgRkIpIOKAlCDZgtmG2KfYqSDYs9io2YIg2YXZgdiq2YjYrdipIiwKICAi2KfZhNmD2YTZhdin2Kog2KfZhNmF2YHYqtin2K3ZitipINin2YTZhdmG2YfYrNmK2Kkg2YHZiiDYp9mE2YPZiNmF2YbYqtin2KogKNiq2KjZiNmK2LYv2KPZhNmFL9mG2YrYtCkg2YXZitiy2Kkg2YbYs9mEINin2YTZgdix2YrYr9ipIOKAlCDZhdit2K/YtCDYqNmK2YbYp9mB2LMg2LnZhNmK2YfYpyIsCiAgIti02LHYqNmK2YYg2YjYtNmF2KfZhCDYp9mE2K/ZgtmH2YTZitipINmB2LHYp9i6INis2LrYsdin2YHZiiDZg9in2YXZhCDigJQg2YPZhCDYp9mE2YXZhtin2YHYs9mK2YYg2YXZhtin2LXYsdipL9mC2KfZh9ix2KkiCiBdLAogImhvb2tzIjogWwogICLYs9ik2KfZhCDYtdin2K/ZhTogwqvigKbYnyDZhdinINiq2LPYqtmG2YrYtMK7IOKAlCDYpdmG2YLYp9iw2Yov2KrYrdiw2YrYsdmKIiwKICAi2KrYtdit2YrYrSDYrtix2KfZgdipOiDCq9mE2Ygg2YHYp9mD2LHYqSDYpdmG4oCmINin2YTZhdi52YTZiNmF2Kkg2K/ZiiDYutmE2LfCuyIsCiAgItix2YLZhSDZhdit2K/YrzogwqvZhdiu2LLZiNmG2YogMC434oCmINmK2LnZhtmKINil2YrZhyDYqNin2YTYuNio2LfYn8K7IiwKICAi2LnYttmI2Kkg2YLYp9mE2Ko6INiz2KTYp9mEINit2YLZitmC2Yog2YXZhiDYp9mE2YPZiNmF2YbYqtin2Kog2KjYtdmI2Kog2KfZhNis2YXZh9mI2LEiLAogICLYs9io2Kgg2YXYrtmB2Yo6IMKr4oCm2YXZhdiq2KfYstip2Iwg2KjYsyDZgdmK2Ycg2LPYqNioINmF2K7ZgdmKINio2YrYqNmI2ZHYuCDZg9mEINit2KfYrNipwrsiCiBdLAogImltcHJvdmVtZW50cyI6IFsKICBbCiAgICJQMCIsCiAgICLZhdmG2LTZiNixINmF2KvYqNiqIMKr2KfYqNiv2KbZiiDZhdmGINmH2YbYp8K7IiwKICAgItiv2LHYrNipINiq2K3ZiNmK2YQg2KfZhNi12YHYrdipIDQ0LzEwMCDZgdmKINin2YTYqtiv2YLZitmCIOKAlCDYp9mE2YXYq9io2Kog2YrZiNis2ZHZhyDYp9mE2LLYp9im2LHYqSDYp9mE2KzYr9mK2K/YqSDZhNiu2LfZiNipINit2KzYsiDZiNin2K3Yr9ipINmI2KfYttit2KkiCiAgXSwKICBbCiAgICJQMCIsCiAgICJDVEEg2YjYp9it2K8g2KvYp9io2Kog2YHZiiDZhtmH2KfZitipINmD2YQg2YXYrdiq2YjZiSIsCiAgICLYqNin2KrYsdmGIFJveWFsINin2YTYrdin2YPZhTog2K/YudmI2Kkg2YjYp9it2K/YqSDZhdiq2YPYsdix2KkuINi52YbYr9mG2Kc6INi52YTZkdmC2Yog2KjZg9mE2YXYqSDZhdmB2KrYp9it2YrYqSAo2KPZhNmFL9iq2KjZiNmK2LYv2YbZiti0KSDYo9mIINin2K3YrNiy2Yog2KjYsdmC2YUg2YjYp9it2K8iCiAgXSwKICBbCiAgICJQMCIsCiAgICLYqtir2KjZitiqINmI2KrZitix2Kkg2KfZhNmG2LTYsSA04oCTNSDZgdmK2K/ZitmI2YfYp9iqINij2LPYqNmI2LnZitmL2KciLAogICAi2KfZhNmG2YXZiCDYp9mE2K3Yp9mE2YogKCs3MSUg2YXYtNin2YfYr9in2KopINis2KfZiiDZhdmGINmF2K3YqtmI2Ykg2KPZgtmEINmF2YYg2KfZhNmE2KfYstmFIOKAlCDYp9mE2YjYqtmK2LHYqSDZh9mKINin2YTYsdin2YHYudipINin2YTYo9mI2YTZiSIKICBdLAogIFsKICAgIlAxIiwKICAgItmC2KfYudiv2Kkg2KPZiNmEINir2KfZhtmK2KrZitmGOiDZh9mI2YMg2YLYqNmEINij2Yog2YXZgtiv2YXYqSIsCiAgICLZhdi02KfZh9iv2KfYqiDYp9mE2YAzINir2YjYp9mG2Y0g2YPYp9mG2KogLTM2JSDZgdmKINin2YTYqtiv2YLZitmCIOKAlCDYp9mE2LPYpNin2YQv2KfZhNi12K/ZhdipINij2YjZhNmL2KfYjCDZiNin2YTYqti52LHZitmBINio2LnYr9mK2YYiCiAgXSwKICBbCiAgICJQMSIsCiAgICLZhdit2KrZiNmJINmC2KfYqNmEINmE2YTZhdi02KfYsdmD2Kkg2YjYp9mE2K3Zgdi4IiwKICAgItin2YTZhdi02KfYsdmD2KfYqiDZg9in2YbYqiDYtdmB2LEg2YHZiiDZgdiq2LHYqSDYp9mE2KrYr9mC2YrZgiDigJQg2YLZiNin2KbZhSDZgdit2LUg2YjYrtix2KfZgdin2Kog2YXYtdit2K3YqSA9INit2YHYuCDZiNmF2LTYp9ix2YPYqSIKICBdLAogIFsKICAgIlAxIiwKICAgItin2YTYsdivINi52YTZiSDYp9mE2YPZiNmF2YbYqtin2Kog2YHZiiDYo9mI2YQg2LPYp9i52KrZitmGIiwKICAgItmG2KfZgdiw2Kkg2KfZhNiq2YHYp9i52YQg2KfZhNiw2YfYqNmK2Kkg4oCUINin2YTYqNmI2Kog2KjZiti62LfZiiDYp9mE2YPZhNmF2KfYqiDYp9mE2YXZgdiq2KfYrdmK2KnYjCDZiNin2YTYqNin2YLZiiDYsdivINio2LTYsdmKINiz2LHZiti5IgogIF0sCiAgWwogICAiUDIiLAogICAi2LPZhNiz2YTYqSDCq9il2YrZhyDYp9mE2YTZiiDYqNmK2K3Yr9ivINiq2YPZhNmB2Kkg2LHYrdmE2Kkg2KfZhNit2YLZhtifwrsiLAogICAi2KjYqtin2K7YryDZgdis2YjYqSDCq9io2YPYp9mF2J/CuyDYqti52YTZitmF2YrZi9inINmF2YYg2LrZitixINij2Yog2LPYudixINir2KfYqNiqINmF2YbYtNmI2LEg4oCUINiu2Lcg2KPYrdmF2LEg2YXYrdmB2YjYuCIKICBdLAogIFsKICAgIlAyIiwKICAgItil2K3Zitin2KEg2KXZhtiz2KrYrNix2KfZhSDYqNio2KfZitmIINit2KzYsiDZiNin2LbYrSIsCiAgICLZgtmG2KfYqSDZhdmH2YXZhNipINi52YbYryDZg9mEINin2YTZhdmG2KfZgdiz2YrZhiDYp9mE2YPYqNin2LEg4oCUINio2KfYqtix2YYg2LnZiNmK2LbYqSAo2YjYp9iq2LPYp9ioICsgTGlua3RyZWUpINmC2KfYqNmEINmE2YTYqtmD2YrZitmBIgogIF0sCiAgWwogICAiUDIiLAogICAi2YLYtdi1INmG2KzYp9itINmF2YjYq9mC2Kkg4oCUINio2YXZiNin2YHZgtipINmD2KrYp9io2YrYqSDZgdmC2LciLAogICAi2KPZgtmI2Ykg2KjYp9iq2LHZhiDYqtit2YjZitmEINi52YbYryDYp9mE2LnYrNmF2Yog2YjZitmH2KfYqCDigJQg2YXZhdmG2YjYuSDZhdmGINi62YrYsSDZhdmI2KfZgdmC2Kkg2KfZhNit2KfZhNipINin2YTZhdmD2KrZiNio2KkiCiAgXQogXSwKICJrcGlzIjogWwogIFsKICAgItil2KzZhdin2YTZiiDYp9mE2YXYqtin2KjYudmK2YYiLAogICAiOTYyMyIsCiAgICLZhNmC2LfYqSDYrdin2YTZitipIgogIF0sCiAgWwogICAi2KfZhNmF2LTYp9mH2K/Yp9iqIOKAlCAyOCDZitmI2YUiLAogICAi2aPZotmgINij2YTZgSIsCiAgICIoKzg5JSkiCiAgXSwKICBbCiAgICLZhdi02KfZh9iv2YjZhiDZgdix2YrYr9mI2YYiLAogICAi2aLZoNmmINij2YTZgSIsCiAgICIoKzEwMCUpIgogIF0sCiAgWwogICAi2KfZhNiq2YHYp9i52YQg2LTYp9mF2YQg2KfZhNmG2YLYsdin2KoiLAogICAiOCw0NzMiLAogICAiKCs5OCUpIgogIF0sCiAgWwogICAi2YXYqtin2KjYudmI2YYg2KzYr9ivIiwKICAgIjMsMzY1IiwKICAgIigrMTQzJSkiCiAgXSwKICBbCiAgICLYtdin2YHZiiDYp9mE2YXYqtin2KjYudmK2YYiLAogICAiMywyNTkiLAogICAiKCsxNDElKSIKICBdLAogIFsKICAgItiy2YrYp9ix2KfYqiDYp9mE2KjYsdmI2YHYp9mK2YQiLAogICAiNCwzODEiLAogICAiKCs1NCUpIgogIF0sCiAgWwogICAi2YXYrdiq2YjZiSDZhdmG2LTZiNixIiwKICAgIjI4IiwKICAgIigrNCUpIgogIF0KIF0sCiAibG9jYWwiOiBbCiAgWwogICAiUm95YWwgRmVydGlsaXR5IOKAlCDYp9mE2YXZhti12YjYsdipIiwKICAgIjIzMEsgRkIiLAogICAi2K3YrNmFINi22K7ZhSArINiq2K3ZiNmK2YQg2YXYqNin2LTYsSDZhNix2YLZhSDZhdmI2K3YryIsCiAgICLZh9mI2YMg2KrYrdiv2YrYryDYp9mE2YbZiNi5ICsgwqvYo9i52YTZiSDZhtiz2Kgg2YbYrNin2K3CuyDZgdmKINio2YjYs9iqIDIyINmG2YjZgdmF2KjYsSAo2K8uINmF2K3ZhdivINin2YTZhtis2KfYsSnYmyDYs9mE2LPZhNipIMKr2KfZhNiz2KfYudipINmh2aDigKYg2KPZhdmEINis2K/Zitivwrsg2YXYs9iq2YXYsdip2Jsg2YjYqtmK2LHYqSB+2YPZhCDZitmI2YXZitmGIgogIF0sCiAgWwogICAiWWFoYWIgRmVydGlsaXR5IOKAlCDYp9mE2YXZhti12YjYsdipIiwKICAgIjEzMEsgRkIgwrcgMTIuNUsgSUciLAogICAi2KXZitmC2KfYuSDZhdmG2KrYuNmFICsg2YLYtdi1INmG2KzYp9itIiwKICAgItmG2LTYsSDZg9mEIDLigJM0INij2YrYp9mFIOKAlCDZg9mI2YXZhtiq2KfYqtmHINi62LHZgtin2YbYqSDCq9io2YPYp9mF2J/CuyIKICBdLAogIFsKICAgItivLiDYtNix2YrZgSDYp9mE2LnZitiz2YjZiiIsCiAgICI2NUsgRkIiLAogICAi2KrYudmE2YrZhdmKINiv2YPYqtmI2LEt2YTZg9in2YXZitix2Kcg2YXYq9mEINmG2LPZhNiMIENUQSDYo9i22LnZgSIsCiAgICLZgdin2LHZgtmG2Kcg2KfZhNmF2YXZg9mGOiDZgtmI2Kkg2KfZhNiv2LnZiNipINmE2YTYrdis2LIiCiAgXSwKICBbCiAgICLYry4g2YXYrdmF2K8g2LnZiNmK2LbYqSIsCiAgICI0OUsgRkIgwrcgMTYuM0sgSUciLAogICAi2KPZgtmI2Ykg2LHYqNi3INmF2K3YqtmI2YnihpLYrdis2LIg2LnZhNmJIElHIiwKICAgItmI2KfYqtiz2KfYqCArIExpbmt0cmVlINmB2Yog2KfZhNio2KfZitmIIgogIF0sCiAgWwogICAi2K8uINmF2K3ZhdivINin2YTYudis2YXZiiIsCiAgICI3LjZLIEZCIiwKICAgItij2YLYsdioINmF2YbYp9mB2LMg2YTZiNiy2YYg2YbYs9mEIOKAlCDZitmB2YjYsiDYqNin2YTYqtmI2KvZitmCIiwKICAgIsKr2KfZhNij2K7YqNin2LEg2KfZhNiz2LnZitiv2KnCuyDYqNmAIEJldGEtSENHIOKAlCDYqNmI2LPYqiA5MiDZg9mI2YXZhtiqIgogIF0sCiAgWwogICAi2K8uINij2K3ZhdivINi52KjYp9izIC8gR3JhdmlkYSIsCiAgICIzLjhLIEZCIiwKICAgItmH2YjZiNmDINin2YTYs9i52LEg2KfZhNi12LHZititINin2YTZiNit2YrYryDZhdit2YTZitmL2KciLAogICAi2LPYudixINmF2LnZhNmGIDIwLDAwMCDYrCDigJQg2K7YtyDYo9it2YXYsSDYudmG2K/ZhtinIgogIF0KIF0sCiAibmF0aW9uYWwiOiBbCiAgWwogICAi2K/Yp9ixINin2YTYt9ioIiwKICAgIjEuM00gRkIiLAogICAi2LnYsdi2INit2YLZhiDZhdis2YfYsdmKIDIyLDkwMCDYrCAoMiDZhtmI2YHZhdio2LHYjCAyNjAg2YPZiNmF2YbYqiDZitiz2KPZhNmI2YYg2LnZhiDYp9mE2YXYtNmF2YjZhCkgKyDYsdmK2YQg2LTYsditINiu2LfZiNin2Kog2KfZhNit2YLZhiDZgdmKIDMg2YXYsdin2K3ZhCAoMjAg2YbZiNmB2YXYqNixKSIKICBdLAogIFsKICAgItii2K/ZhSDYp9mE2K/ZiNmE2YoiLAogICAiODUwSyBGQiIsCiAgICLZgti12LUg2YbYrNin2K0g2LnYp9im2YTZitipICsg2KjYp9mC2KfYqiDYqNio2YbZiNivINmF2YPYqtmI2KjYqSArINix2K8g2LnZhNmJINmD2YQg2YPZiNmF2YbYqiIKICBdLAogIFsKICAgItijLtivLiDZhdit2YXYryDZhdmC2KjZhCIsCiAgICI0MTBLIEZCIiwKICAgIti02YfYp9iv2KfYqiDYrdin2YTYqSDZg9in2YXZhNipICsg2KfZhNix2YLZhSDYudmE2YbZi9inINmB2Yog2KfZhNmD2YjZhdmG2KrYp9iqIgogIF0sCiAgWwogICAi2YHYsditINmE2YTYrti12YjYqNipIiwKICAgIjI1MEsgRkIiLAogICAi2YfZiNmI2YMg2KfZhNiz2LnYsSDYo9mI2YTZi9inIOKAlCDZhdi5INiq2LTZg9mK2YMg2LnZhNmG2YogKNiv2LHYsyDYudmD2LPZiikiCiAgXSwKICBbCiAgICLYp9mE2YXYsdmD2LIg2KfZhNmF2LXYsdmKINmE2KPYt9mB2KfZhCDYp9mE2KPZhtin2KjZitioIiwKICAgIjE3MEsgRkIiLAogICAi2LTYsdin2YPYqSBSYWhldCBCYWxseSArINmG2YXZiNiw2Kwg2YTZitiv2LIiCiAgXQogXSwKICJuaWNoZSI6IFsKICBbCiAgICJMZXMgRXhwZXJ0cyDigJQg2KfZhNiu2KjYsdin2KEiLAogICAxNjI1NzksCiAgICLYp9mE2KPYudmE2Ykg4oCUINmC2YHYsiArMTAsODQ3ICgrNy4xJSkg2K7ZhNin2YQg2YrZiNmFINio2LnYryDYrdmE2YLYqSDYp9mE2KPYrdivIDI5INmG2YjZgdmF2KjYsSAo2YXYs9iq2YbYqtisOiDYqtmI2YLZitiqINin2YTYrdmE2YLYqSDYp9mE2KPYs9io2YjYudmK2KkpIgogIF0sCiAgWwogICAi2K8uINij2K3ZhdivINi52KjYryDYp9mE2YTZhyIsCiAgIDcyNDU2LAogICAi2K/YrtmI2YQg2KzYr9mK2K8g4oCUINmG2LPYpyDZiNiq2YjZhNmK2K8gKyDYqtis2YXZitmEINmG2LPYp9im2YrYjCDYp9mE2YLYp9mH2LHYqdibINmH2YjZgyDYp9mE2K7YtdmI2LXZitipINmB2Yog2KfZhNmI2YTYp9iv2KkgKyDZhdit2KrZiNmJINi02K7YtdmKICjYo9ioINmI2LfYqNmK2KgpIgogIF0sCiAgWwogICAi2YXZhiDYrNmI2KciLAogICA2MDkxNiwKICAgIisxLDM1OSAoKzIuMyUpINiu2YTYp9mEINmK2YjZhSIKICBdLAogIFsKICAgIti52YrYp9iv2Kkg2KfZhNiv2YPYqtmI2LHYqSDYtNix2YjZgiDZhtmI2LHZiiDYp9mE2YbYudmK2YXZiiIsCiAgIDE3OTg1LAogICAi2K/YrtmI2YQg2KzYr9mK2K8g4oCUINio2LrYr9in2K/YmyDYrtin2LHYrCDYp9mE2LPZiNmCINin2YTZhdi12LHZiiDZhNmD2YYg2YHZiiDZhtmB2LMg2KfZhNmG2YrYqti0IgogIF0sCiAgWwogICAi2K8uINi62LLZiNin2YYg2KfZhNiy2LnZitmFIiwKICAgODk3NiwKICAgIis4NSDYrtmE2KfZhCDZitmI2YUiCiAgXQogXSwKICJwYWdlX25hbWUiOiAi2K8uINiu2KfZhNivINin2YTYrdmG2LfZiNixIOKAoiBEci4gS2hhbGVkIEVsaGFudG9yIiwKICJwYXR0ZXJucyI6IFsKICAi2YLYtdi1INin2YTZhtis2KfYrSDYp9mE2YXZiNir2YLYqSA9INij2YLZiNmJINio2KfYqtix2YYg2KrYrdmI2YrZhCAo2YrZh9in2KjYjCDYp9mE2LnYrNmF2YrYjCDYotiv2YUpIOKAlCDYudmG2K/ZhtinINio2YXZiNin2YHZgtipINmD2KrYp9io2YrYqSDZgdmC2LciLAogICJDVEEg2YjYp9it2K8g2YjYp9i22K0g2YjZhdiq2YPYsdixINmB2Yog2YPZhCDYqNmI2LPYqiAo2LHZiNmK2KfZhCkg2YrYutmE2Kgg2YXYrdiq2YjZiSDZgtmI2Yog2KjZhNinINiv2LnZiNipIiwKICAi2KXZitmC2KfYuSDZhti02LEg2YXZhtiq2LjZhSDZg9mEIDLigJM0INij2YrYp9mFINmK2KjZhtmKINiq2YjZgti5INin2YTYrNmF2YfZiNixIiwKICAi2KfZhNiz2LnYsTog2YXYrtmB2Yog2YHYqti62LHZgiDYp9mE2YPZiNmF2YbYqtin2Kog2KjZgMKr2KjZg9in2YXYn8K7INij2Ygg2LXYsdmK2K0g2YHZitmH2YjZgyDZiNmK2KzYsNioINiq2LTZg9mK2YMg4oCUINin2YTZiNiz2Lcg2KfZhNiq2LnZhNmK2YXZiiDZgdin2LbZjSIsCiAgItmH2KfYtNiq2KfYrCDYq9in2KjYqiDZiNin2K3YryDZitio2YbZiiDYo9ix2LTZitmBINmH2YjZitipICjYr9in2LEg2KfZhNi32KgpIOKAlCDZhtiz2YQg2LnZhtiv2YcgI9i52YrYtNmKX9ij2YXZhtmK2KrZgyIsCiAgItij2LPYptmE2Kkg2KfZhNis2YXZh9mI2LEg2YjZgtmI2K8g2KfZhNmF2K3YqtmI2Ykg2KfZhNij2LnZhNmJINiq2YHYp9i52YTZi9inINmB2Yog2KfZhNmG2YrYqti0ICjYqNin2KrYsdmGINmI2KbYp9mFINin2YTYqNmG2KcpIiwKICAi2LTYsditINin2YTYsdit2YTYqSDYrti32YjYqSDYqNiu2LfZiNipINmB2Yog2LHZitmEINmI2KfYrdivICjYr9in2LEg2KfZhNi32KggMjAg2YbZiNmB2YXYqNixKSDigJQg2YHZiNix2YXYp9iqINiq2LnZhNmK2YXZiiDYrNin2YfYsiDZhNmE2KrZg9mK2YrZgSDYudmG2K8g2YbYs9mEIiwKICAi2LLYp9mI2YrYqSDYp9mE2YLZitmFL9in2YTYrti12YjYtdmK2Kkg2YHZiiDYp9mE2YjZhNin2K/YqSDYqtis2LDYqCDYqtmB2KfYudmE2YvYpyDYpdmK2KzYp9io2YrZi9inINmC2YjZitmL2KcgKNij2K3ZhdivINi52KjYryDYp9mE2YTZhzog2LHZitmEIDEuOEsg2YTYp9mK2YPYjCDZg9mI2YXZhtiq2KfYqiDYr9i52YUpIiwKICAi2YfZiNmDIMKr2KrYrdiv2YrYryDYp9mE2YbZiNi5wrsg2YXYuSDYp9mE2K3ZgtmGINin2YTZhdis2YfYsdmKINmK2LjZh9ixINi52YbYryDYsdmI2YrYp9mEICgyMiDZhtmI2YHZhdio2LEpIOKAlCDZhdmI2LbZiNi5INit2LPYp9iz2Jsg2YbYs9mEINmE2Kcg2YrZhtiz2K4g2KfYr9i52KfYodin2Kog2KfZhNmG2KzYp9itINin2YTZhdi12KfYrdio2Kkg2YTZhyIKIF0sCiAicG9zdHMiOiBbCiAgWwogICAi2YrYp9iv2YPYqtmI2LEg2KPZhtinICDYs9it2KjYqiAxNdio2YjZiti22YcuLi4uLi4g2KjYsyDYp9mE2YXYudmF2YQg2YLYp9mE2Yog2YPZhNmH2YUg2YHYp9ix2LrZitmK2YYg8J+YovCfmKLwn5ii8J+YoiDYpdmK2Ycg2KfZhNiz2KjYqCDZhNij2YbZiiDigKYiLAogICAi2KfZhNir2YTYp9ir2KfYoSAxINiv2YrYs9mF2KjYsSDigJQgMjM6MzAiLAogICAxMDMxNiwKICAgMTA3CiAgXSwKICBbCiAgICLZgtio2YQg2YXYpyDYqtio2K/Yo9mKINix2K3ZhNipINin2YTYrdmC2YYg2KfZhNmF2KzZh9ix2YrigKYg2YTYp9iy2YUg2KrZg9mI2YbZiiDZgdin2YfZhdipINil2YbYqtmQINiv2KfYrtmE2Kkg2LnZhNmJINil2YrZhyHinIvinIvinIvinIsgICDYudi02KfZhuKApiIsCiAgICLYp9mE2LPYqNiqIDI4INmG2YjZgdmF2KjYsSDigJQgMjE6MzgiLAogICAxNzcwLAogICAxNgogIF0sCiAgWwogICAi4pqg77iPINin2YTYr9mI2LHZhyDYutin2KjYqiDZiNin2K7Yqtio2KfYsSDYp9mE2K3ZhdmEINil2YrYrNin2KjZiiAg2YjZgdmJINi52YbYr9mDINij2YTZhSDZgdmKINmG2KfYrdmK2Kkg2YjYp9it2K/Yqdif4oGJ77iP4oGJ77iP4oGJ77iP4oGJ77iP4oGJ77iP4oGJ77iPINmI2LPigKYiLAogICAi2KfZhNiu2YXZitizIDI2INmG2YjZgdmF2KjYsSDigJQgMTg6MjciLAogICAyMzkzLAogICAxMwogIF0sCiAgWwogICAi2KPYrNmG2Kkg2YXZhdiq2KfYstip4oCmINmI2KfZhNit2YLZhiDYp9mE2YXYrNmH2LHZiiDYqNmK2YHYtNmE2J8hIPCfmLMg2LfYqCDZh9mEINmB2YPYsdiq2Yog2KXZhiDYp9mE2YXYtNmD2YTYqSDZhdmF2YPZhiDYqtmD2YjZhiDZgdmKINmF2YPYp9mGINmF4oCmIiwKICAgItin2YTYo9ix2KjYudin2KEgMjUg2YbZiNmB2YXYqNixIOKAlCAyMTozMSIsCiAgIDM4NDIsCiAgIDQxCiAgXSwKICBbCiAgICLYp9mE2K/ZiNix2Kkg2KfZhNi02YfYsdmK2Kkg2KjYr9ij2Kog2KrZgtmEINiu2KfZhNi1INij2Ygg2KrZitis2Yog2YHZiiDYtdmI2LHZhyDZhtmC2Lcg2K7ZgdmK2YHZhy4uLi4g2KPZiCDYrdiq2Yog2YXYudiv2KrYtCDYqNiq2YbYstmEINiu2KfigKYiLAogICAi2KfZhNin2KvZhtmK2YYgMjMg2YbZiNmB2YXYqNixIOKAlCAyMToxMiIsCiAgIDEzOTI2LAogICAxODkKICBdLAogIFsKICAgIti52YbYr9mDINmE2YrZgdipINmB2Yog2KfZhNix2K3ZhdifINmF2LQg2YXYudmG2Ykg2YPYr9mHINil2YbZgyDZhdit2KrYp9is2Kkg2LnZhdmE2YrYqSEg8J+RgCAg2YPYqtmK2LEg2YXZhiDYp9mE2LPZitiv2KfYqiDYo9mI2YQg2YXYpyDZitiz2YXYueKApiIsCiAgICLYp9mE2KzZhdi52KkgMjAg2YbZiNmB2YXYqNixIOKAlCAxOToyMiIsCiAgIDE3NTcsCiAgIDIxCiAgXSwKICBbCiAgICLZhNmIINmI2YTYr9iq2Yog2YLZiti12LHZiiDYo9mI2YQg2YXYsdipINmH2YQg2YXYudmG2Ykg2YPYr9mHINil2YYg2YPZhCDZiNmE2KfYr9in2KrZgyDYqNi52K8g2YPYr9mHINmE2KfYstmFINiq2YPZiNmGINmC2YrYtdix2YrYnyDZiNmE2Kcg2YXZheKApiIsCiAgICLYp9mE2KfYq9mG2YrZhiAxNiDZhtmI2YHZhdio2LEg4oCUIDIzOjE5IiwKICAgMjY3MywKICAgMTgKICBdLAogIFsKICAgIuKcqOKcqNmH2YQg2YXZhdmD2YYg2YbYrdiz2ZHZhiDYrNmI2K/YqSDYp9mE2KjZiNmK2LbYp9iqINit2KrZiSDZhNmIINin2YTYudmF2LEg2KjZitij2KvYsSDYudmE2YrZh9in2J8g4oGJ77iP4oGJ77iP4oGJ77iP4oGJ77iP8J+klPCfkYfwn5GH8J+Rh/CfkYfwn5GH8J+Rh/CfkYfwn5GH8J+Rh/CfkYfwn5GHICAg2KfigKYiLAogICAi2KfZhNiz2KjYqiAxNCDZhtmI2YHZhdio2LEg4oCUIDE4OjMxIiwKICAgOTYzMiwKICAgMTQyCiAgXSwKICBbCiAgICLZhdi0INmD2YQg2KPZhNmFINiv2YjYsdipINi02YfYsdmK2Kkg2LfYqNmK2LnZiuKApiDZiNmF2LQg2YPZhCDZiNis2Lkg2YTYp9iy2YUg2KrYqti52KfZiti02Yog2YXYudin2YfinIvinIvinIvinIvinIvinIsgICDZgdmKINiz2KrYp9iqINmD2YQg2LTZh9ixIOKApiIsCiAgICLYp9mE2KPYsdio2LnYp9ihIDExINmG2YjZgdmF2KjYsSDigJQgMTk6NDgiLAogICA5NzExOCwKICAgMjgzNgogIF0sCiAgWwogICAi8J+aqCDZhNmIINmB2KfZg9ix2Kkg2KXZhiDYp9mE2KrYqNmI2YrYtiDZhNin2LLZhSDZitit2LXZhCDZitmI2YUgMTQg2YXZhiDYp9mE2K/ZiNix2KnYnyDYrtmE2Yog2KjYp9mE2YPigKYg2KfZhNmF2LnZhNmI2YXYqSDYr9mKINmF2YXZg9mGINiq2K7ZhOKApiIsCiAgICLYp9mE2KfYq9mG2YrZhiA5INmG2YjZgdmF2KjYsSDigJQgMTc6MjkiLAogICA3NDA3NywKICAgMTM2NwogIF0KIF0sCiAicmVlbHMiOiBbCiAgWwogICAi2KPZhNmFINin2YTYr9mI2LHYqSDYp9mE2YTZiiDZhdi0INi32KjZiti52YoiLAogICAiwqvZhdi0INmD2YQg2KPZhNmFINiv2YjYsdipINi32KjZiti52YrigKYg2KfZhNmI2KzYuSDYr9mHINmF2YXZg9mGINmK2YPZiNmGINix2LPYp9mE2KnCuyIsCiAgICLYp9mE2KPZgtmI2Ykg2KrYp9ix2YrYrtmK2YvYpzogNzksMTA3INmF2LTYp9mH2K/YqSDZiDIsMjU1INiq2YHYp9i52YQiCiAgXSwKICBbCiAgICLYrtix2KfZgdipINin2YTYqtio2YjZiti2INmK2YjZhSAxNCIsCiAgICLCq9mE2Ygg2YHYp9mD2LHYqSDYp9mE2KrYqNmI2YrYtiDZhNin2LLZhSDZitmI2YUgMTTigKYg2KfZhNmF2LnZhNmI2YXYqSDYr9mKINi62YTYt8K7IiwKICAgIjM5LDA0OCDZhdi02KfZh9iv2Kkg4oCUINio2KfYqtix2YYg2KrYtdit2YrYrSDYp9mE2K7Ysdin2YHYp9iqIgogIF0sCiAgWwogICAi2KXZitmHINin2YTZhNmKINio2YrYrdiv2K8g2KrZg9mE2YHYqSDYp9mE2K3ZgtmG2J8iLAogICAiwqvYp9mE2K3ZgtmGINio2YPYp9mF2J8g2KfZhNiz2KTYp9mEINmG2YHYs9mHINi62YTYtyDigJQg2KfZhNi12K0g2KrYs9ij2YTZiiDYudmGINiv2YfCuyIsCiAgICLYp9mE2YHYrNmI2Kkg2KfZhNiw2YfYqNmK2Kk6INij2LnZhNmJINiz2KTYp9mEINi52YbYryDZg9mEINin2YTZhdmG2KfZgdiz2YrZhiIKICBdLAogIFsKICAgIti52LbZiNipINmC2KfZhNiqOiDZhdiu2LLZiNmG2YogMeKApiIsCiAgICLCq9i52LbZiNipINmC2KfZhNiqOiDZhdiu2LLZiNmGINin2YTZhdio2YrYtiDYudmG2K/ZiiAx2Iwg2YrYudmG2Yog2KfZhNit2YXZhCDZhdiz2KrYrdmK2YTYn8K7IiwKICAgItio2KfYqtix2YYg2KPYs9im2YTYqSDYp9mE2KzZhdmH2YjYsSDigJQg2KfZhNij2LnZhNmJINiq2YHYp9i52YTZi9inINmB2Yog2KfZhNmG2YrYqti0IgogIF0sCiAgWwogICAi2KPYrNmG2Kkg2YXZhdiq2KfYstipINmI2KfZhNit2YLZhiDYqNmK2YHYtNmE2J8iLAogICAiwqvYo9is2YbYqSDZhdmF2KrYp9iy2KnigKYg2YjYp9mE2K3ZgtmGINmB2LTZhNifINmB2YrZhyDYs9io2Kgg2YXYrtmB2YrCuyIsCiAgICLZhtiz2K7YqtmHINin2YTYo9mI2YTZiSAzLDY4OSDZhdi02KfZh9iv2Kkg2YjZhdiq2LXYp9i52K/YqSIKICBdLAogIFsKICAgIti52YTYp9mF2Kkg2KfZhNit2YXZhCDYrtin2LHYrCDYp9mE2LHYrdmFIiwKICAgIsKr2KfYrtiq2KjYp9ixINil2YrYrNin2KjZiiDZiNij2YTZhSDZgdmKINmG2KfYrdmK2Kkg2YjYp9it2K/YqdifINmF2Kcg2KrYs9iq2YbZiti0wrsiLAogICAiMiwyMTgg2YXYtNin2YfYr9ipIOKAlCDZhdit2KrZiNmJINil2YbZgtin2LDZiiDZgtin2KjZhCDZhNmE2YXYtNin2LHZg9ipIgogIF0sCiAgWwogICAi2KzZiNiv2Kkg2KfZhNio2YjZiti22KfYqiDZiNin2YTYudmF2LEiLAogICAiwqvYp9mE2LnZhdixINio2YrYo9ir2LEg2LnZhNmJINin2YTYqNmI2YrYttin2KrigKYg2KjYsyDZgdmK2Ycg2K3Yp9is2KfYqiDZgdmKINil2YrYr9mDwrsiLAogICAiOSw0OTgg2YXYtNin2YfYr9ipINmIMTM4INiq2YHYp9i52YQiCiAgXSwKICBbCiAgICLYr9mI2LHYqtmDINio2KrZgtmE2J8iLAogICAiwqvYr9mI2LHYqtmDINio2YLYqiDZhtmC2Lcg2K7ZgdmK2YHYqSDZiNin2YTZhdi62LUg2YXZiNis2YjYr9ifINiv2Yog2LnZhNin2YXYqcK7IiwKICAgItin2YTYqti12KfZgtin2Kog2KfZhNix2K3ZhTogOSw0Mjkg2YXYtNin2YfYr9ipINmIMTA2INiq2YHYp9i52YQiCiAgXQogXSwKICJzeW5jZWRfYXQiOiAi2KfZhNiu2YXZitizIDMg2K/Zitiz2YXYqNixIDIwMjYg4oCUIDAxOjA0INio2KrZiNmC2YrYqiDYp9mE2YLYp9mH2LHYqSIsCiAidmVyZGljdCI6ICLYr9iu2YjZhNin2YYg2KzYr9mK2K/Yp9mGINmB2Yog2KfZhNmG2YrYqti0OiDYry4g2KPYrdmF2K8g2LnYqNivINin2YTZhNmHICg3Miw0NTYg4oCUINiy2KfZiNmK2Kkg2K7YtdmI2LXZitipL9mC2YrZhSDZgtmI2YrYqSkg2YjYudmK2KfYr9ipINi02LHZiNmCINin2YTZhti52YrZhdmKINmF2YYg2KjYutiv2KfYr9ibIExlcyBFeHBlcnRzINmC2YHYsiArNy4xJSDYqNi52K8g2K3ZhNmC2Kkg2KfZhNij2K3Yry4g2KzZhNmI2LHZitinINmI2LnYqNiv2KfZhNmE2Ycg2KfZhNi62LLZiCDYrtix2KzYpyDZhdmGINin2YTYrtmF2LPYqSDYp9mE2KPZiNin2KbZhC4g2K/Yp9ixINin2YTYt9ioINmK2LTYsditINix2K3ZhNipINin2YTYrdmC2YYg2K7Yt9mI2Kkg2KjYrti32YjYqSDZgdmKINix2YrZhNiMINmI2LHZiNmK2KfZhCDZitix2YjZkdisINmE2YfZiNmDINiq2K3Yr9mK2K8g2KfZhNmG2YjYuSDigJQg2LnZhtmCINin2YTYstis2KfYrNipINi52YbYryDZhtiz2YQg2YTYs9mHINin2YTYqtit2YjZitmEOiBDVEEg2KvYp9io2KogKyDZhdmG2LTZiNixINmF2KvYqNiqICsg2YjYqtmK2LHYqSDZhti02LEg2KvYp9io2KrYqS4iLAogInZlcnNpb24iOiAxNTIsCiAid2VlayI6IFsKICBbCiAgICLYp9mE2LPYqNiqIiwKICAgItix2YrZhCBGQVEg2YXZhiDYo9iz2KbZhNipINin2YTYrNmF2YfZiNixICjYs9mE2LPZhNipIMKr2LnYttmI2Kkg2YLYp9mE2KrCuykg4oCUINmF2YjYttmI2Lkg2KPZhNmFINij2Ygg2KrYqNmI2YrYtiIKICBdLAogIFsKICAgItin2YTYo9it2K8iLAogICAi2LHZitmEINmC2LXYqSDYrdin2YTYqSDYqti52YTZitmF2YrYqSAo2KrYtNiu2YrYtSDYutmK2ZHYsSDYp9mE2K7Yt9ipKSDigJQg2YXZhiDYutmK2LEg2KPZiiDYqNmK2KfZhtin2Kog2YXYsdmK2LbYqSIKICBdLAogIFsKICAgItin2YTYp9ir2YbZitmGIiwKICAgItmF2LHYp9is2LnYqSDYqtit2YTZitmEINin2YTZhdmG2KfZgdiz2YrZhiDYp9mE2KPYs9io2YjYudmKICjYr9in2K7ZhNmKKSArINix2YrZhCDYqti12K3ZititINiu2LHYp9mB2KkiCiAgXSwKICBbCiAgICLYp9mE2KvZhNin2KvYp9ihIDE5OjMwIiwKICAgItix2YrZhCDYp9mE2LDYsdmI2Kkg2KfZhNij2YjZhCDigJQg2KPZgtmI2Ykg2YXZiNi22YjYuSDZhdir2KjYqiAo2KfZhNij2YTZhSkg2KjZh9mI2YMg2KPZiNmEINir2KfZhtmK2KrZitmGIgogIF0sCiAgWwogICAi2KfZhNij2LHYqNi52KfYoSAyMjowMCIsCiAgICLYsdmK2YQg2KfZhNiw2LHZiNipINin2YTYq9in2YbZiiDigJQgRkFRINin2YTZgdi02YQg2YjYp9mE2KrZg9ix2KfYsSAo2KfYsdiq2LTYp9itL9io2LfYp9mG2KkpINio2YPZhNmF2Kkg2YXZgdiq2KfYrdmK2KkiCiAgXSwKICBbCiAgICLYp9mE2K7ZhdmK2LMiLAogICAi2KjZiNiz2Kog2KvZgtipOiDYrNmI2YTYqSDYqtis2YfZitiy2KfYqi/Zgdix2YrZgiArINiq2LDZg9mK2LEg2KjZhdmI2KfYudmK2K8g2KfZhNit2KzYsiIKICBdLAogIFsKICAgItin2YTYrNmF2LnYqSIsCiAgICLZitmI2YUg2KfZhNmC2YrYp9izOiDZhdiq2KfYqNi52YjZhiDYrNiv2K8gKyDYsdiz2KfYptmEINmF2KTZh9mE2KkgKyDYo9mB2LbZhCDYsdmK2YQg4oCUINmI2KrYrNmH2YrYsiDYo9iz2KjZiNi5INis2K/ZitivIgogIF0KIF0KfQ==
+{
+ "gaps": [
+  "«بكام؟» أعلى سؤال عند الجميع والكل يرد «خاص» — سلسلة تعليمية عن محددات التكلفة تاخد النية كلها",
+  "إنستجرام مهمل عند كل الكبار (9K–22K رغم مئات الآلاف FB) — قناة سبق مفتوحة",
+  "الكلمات المفتاحية المنهجية في الكومنتات (تبويض/ألم/نيش) ميزة نسل الفريدة — محدش بينافس عليها",
+  "شربين وشمال الدقهلية فراغ جغرافي كامل — كل المنافسين مناصرة/قاهرة"
+ ],
+ "hooks": [
+  "سؤال صادم: «…؟ ما تستنيش» — إنقاذي/تحذيري",
+  "تصحيح خرافة: «لو فاكرة إن… المعلومة دي غلط»",
+  "رقم محدد: «مخزوني 0.7… يعني إيه بالظبط؟»",
+  "عضوة قالت: سؤال حقيقي من الكومنتات بصوت الجمهور",
+  "سبب مخفي: «…ممتازة، بس فيه سبب مخفي بيبوّظ كل حاجة»"
+ ],
+ "improvements": [
+  [
+   "P0",
+   "منشور مثبت «ابدئي من هنا»",
+   "درجة تحويل الصفحة 44/100 في التدقيق — المثبت يوجّه الزائرة الجديدة لخطوة حجز واحدة واضحة"
+  ],
+  [
+   "P0",
+   "CTA واحد ثابت في نهاية كل محتوى",
+   "باترن Royal الحاكم: دعوة واحدة متكررة. عندنا: علّقي بكلمة مفتاحية (ألم/تبويض/نيش) أو احجزي برقم واحد"
+  ],
+  [
+   "P0",
+   "تثبيت وتيرة النشر 4–5 فيديوهات أسبوعيًا",
+   "النمو الحالي (+71% مشاهدات) جاي من محتوى أقل من اللازم — الوتيرة هي الرافعة الأولى"
+  ],
+  [
+   "P1",
+   "قاعدة أول ثانيتين: هوك قبل أي مقدمة",
+   "مشاهدات الـ3 ثوانٍ كانت -36% في التدقيق — السؤال/الصدمة أولًا، والتعريف بعدين"
+  ],
+  [
+   "P1",
+   "محتوى قابل للمشاركة والحفظ",
+   "المشاركات كانت صفر في فترة التدقيق — قوائم فحص وخرافات مصححة = حفظ ومشاركة"
+  ],
+  [
+   "P1",
+   "الرد على الكومنتات في أول ساعتين",
+   "نافذة التفاعل الذهبية — البوت بيغطي الكلمات المفتاحية، والباقي رد بشري سريع"
+  ],
+  [
+   "P2",
+   "سلسلة «إيه اللي بيحدد تكلفة رحلة الحقن؟»",
+   "بتاخد فجوة «بكام؟» تعليميًا من غير أي سعر ثابت منشور — خط أحمر محفوظ"
+  ],
+  [
+   "P2",
+   "إحياء إنستجرام ببايو حجز واضح",
+   "قناة مهملة عند كل المنافسين الكبار — باترن عويضة (واتساب + Linktree) قابل للتكييف"
+  ],
+  [
+   "P2",
+   "قصص نجاح موثقة — بموافقة كتابية فقط",
+   "أقوى باترن تحويل عند العجمي ويهاب — ممنوع من غير موافقة الحالة المكتوبة"
+  ]
+ ],
+ "kpis": [
+  [
+   "إجمالي المتابعين",
+   "9623",
+   "لقطة حالية"
+  ],
+  [
+   "المشاهدات — 28 يوم",
+   "٣٢٠ ألف",
+   "(+89%)"
+  ],
+  [
+   "مشاهدون فريدون",
+   "٢٠٦ ألف",
+   "(+100%)"
+  ],
+  [
+   "التفاعل شامل النقرات",
+   "8,473",
+   "(+98%)"
+  ],
+  [
+   "متابعون جدد",
+   "3,365",
+   "(+143%)"
+  ],
+  [
+   "صافي المتابعين",
+   "3,259",
+   "(+141%)"
+  ],
+  [
+   "زيارات البروفايل",
+   "4,381",
+   "(+54%)"
+  ],
+  [
+   "محتوى منشور",
+   "28",
+   "(+4%)"
+  ]
+ ],
+ "local": [
+  [
+   "Royal Fertility — المنصورة",
+   "230K FB",
+   "حجم ضخم + تحويل مباشر لرقم موحد",
+   "هوك تحديد النوع + «أعلى نسب نجاح» في بوست 22 نوفمبر (د. محمد النجار)؛ سلسلة «الساعة ١٠… أمل جديد» مستمرة؛ وتيرة ~كل يومين"
+  ],
+  [
+   "Yahab Fertility — المنصورة",
+   "130K FB · 12.5K IG",
+   "إيقاع منتظم + قصص نجاح",
+   "نشر كل 2–4 أيام — كومنتاته غرقانة «بكام؟»"
+  ],
+  [
+   "د. شريف العيسوي",
+   "65K FB",
+   "تعليمي دكتور-لكاميرا مثل نسل، CTA أضعف",
+   "فارقنا الممكن: قوة الدعوة للحجز"
+  ],
+  [
+   "د. محمد عويضة",
+   "49K FB · 16.3K IG",
+   "أقوى ربط محتوى→حجز على IG",
+   "واتساب + Linktree في البايو"
+  ],
+  [
+   "د. محمد العجمي",
+   "7.6K FB",
+   "أقرب منافس لوزن نسل — يفوز بالتوثيق",
+   "«الأخبار السعيدة» بـ Beta-HCG — بوست 92 كومنت"
+  ],
+  [
+   "د. أحمد عباس / Gravida",
+   "3.8K FB",
+   "هووك السعر الصريح الوحيد محليًا",
+   "سعر معلن 20,000 ج — خط أحمر عندنا"
+  ]
+ ],
+ "national": [
+  [
+   "دار الطب",
+   "1.3M FB",
+   "عرض حقن مجهري 22,900 ج (2 نوفمبر، 260 كومنت يسألون عن المشمول) + ريل شرح خطوات الحقن في 3 مراحل (20 نوفمبر)"
+  ],
+  [
+   "آدم الدولي",
+   "850K FB",
+   "قصص نجاح عائلية + باقات ببنود مكتوبة + رد على كل كومنت"
+  ],
+  [
+   "أ.د. محمد مقبل",
+   "410K FB",
+   "شهادات حالة كاملة + الرقم علنًا في الكومنتات"
+  ],
+  [
+   "فرح للخصوبة",
+   "250K FB",
+   "هووك السعر أولًا — مع تشكيك علني (درس عكسي)"
+  ],
+  [
+   "المركز المصري لأطفال الأنابيب",
+   "170K FB",
+   "شراكة Rahet Bally + نموذج ليدز"
+  ]
+ ],
+ "niche": [
+  [
+   "Les Experts — الخبراء",
+   162579,
+   "الأعلى — قفز +10,847 (+7.1%) خلال يوم بعد حلقة الأحد 29 نوفمبر (مستنتج: توقيت الحلقة الأسبوعية)"
+  ],
+  [
+   "د. أحمد عبد الله",
+   72456,
+   "دخول جديد — نسا وتوليد + تجميل نسائي، القاهرة؛ هوك الخصوصية في الولادة + محتوى شخصي (أب وطبيب)"
+  ],
+  [
+   "من جوا",
+   60916,
+   "+1,359 (+2.3%) خلال يوم"
+  ],
+  [
+   "عيادة الدكتورة شروق نوري النعيمي",
+   17985,
+   "دخول جديد — بغداد؛ خارج السوق المصري لكن في نفس النيتش"
+  ],
+  [
+   "د. غزوان الزعيم",
+   8976,
+   "+85 خلال يوم"
+  ]
+ ],
+ "page_name": "د. خالد الحنطور • Dr. Khaled Elhantor",
+ "patterns": [
+  "قصص النجاح الموثقة = أقوى باترن تحويل (يهاب، العجمي، آدم) — عندنا بموافقة كتابية فقط",
+  "CTA واحد واضح ومتكرر في كل بوست (رويال) يغلب محتوى قوي بلا دعوة",
+  "إيقاع نشر منتظم كل 2–4 أيام يبني توقع الجمهور",
+  "السعر: مخفي فتغرق الكومنتات بـ«بكام؟» أو صريح فيهوك ويجذب تشكيك — الوسط التعليمي فاضٍ",
+  "هاشتاج ثابت واحد يبني أرشيف هوية (دار الطب) — نسل عنده #عيشي_أمنيتك",
+  "أسئلة الجمهور وقود المحتوى الأعلى تفاعلًا في النيتش (باترن وئام البنا)",
+  "شرح الرحلة خطوة بخطوة في ريل واحد (دار الطب 20 نوفمبر) — فورمات تعليمي جاهز للتكييف عند نسل",
+  "زاوية القيم/الخصوصية في الولادة تجذب تفاعلًا إيجابيًا قويًا (أحمد عبد الله: ريل 1.8K لايك، كومنتات دعم)",
+  "هوك «تحديد النوع» مع الحقن المجهري يظهر عند رويال (22 نوفمبر) — موضوع حساس؛ نسل لا ينسخ ادعاءات النجاح المصاحبة له"
+ ],
+ "posts": [
+  [
+   "يادكتور أنا  سحبت 15بويضه...... بس المعمل قالي كلهم فارغيين 😢😢😢😢 إيه السبب لأني …",
+   "الثلاثاء 1 ديسمبر — 23:30",
+   10316,
+   107
+  ],
+  [
+   "قبل ما تبدأي رحلة الحقن المجهري… لازم تكوني فاهمة إنتِ داخلة على إيه!✋✋✋✋   عشان…",
+   "السبت 28 نوفمبر — 21:38",
+   1770,
+   16
+  ],
+  [
+   "⚠️ الدوره غابت واختبار الحمل إيجابي  وفى عندك ألم في ناحية واحدة؟⁉️⁉️⁉️⁉️⁉️⁉️ وس…",
+   "الخميس 26 نوفمبر — 18:27",
+   2393,
+   13
+  ],
+  [
+   "أجنة ممتازة… والحقن المجهري بيفشل؟! 😳 طب هل فكرتي إن المشكلة ممكن تكون في مكان م…",
+   "الأربعاء 25 نوفمبر — 21:31",
+   3842,
+   41
+  ],
+  [
+   "الدورة الشهرية بدأت تقل خالص أو تيجي في صوره نقط خفيفه.... أو حتي معدتش بتنزل خا…",
+   "الاثنين 23 نوفمبر — 21:12",
+   13926,
+   189
+  ],
+  [
+   "عندك ليفة في الرحم؟ مش معنى كده إنك محتاجة عملية! 👀  كتير من السيدات أول ما يسمع…",
+   "الجمعة 20 نوفمبر — 19:22",
+   1757,
+   21
+  ],
+  [
+   "لو ولدتي قيصري أول مرة هل معنى كده إن كل ولاداتك بعد كده لازم تكون قيصري؟ ولا مم…",
+   "الاثنين 16 نوفمبر — 23:19",
+   2673,
+   18
+  ],
+  [
+   "✨✨هل ممكن نحسّن جودة البويضات حتى لو العمر بيأثر عليها؟ ⁉️⁉️⁉️⁉️🤔👇👇👇👇👇👇👇👇👇👇👇   ا…",
+   "السبت 14 نوفمبر — 18:31",
+   9632,
+   142
+  ],
+  [
+   "مش كل ألم دورة شهرية طبيعي… ومش كل وجع لازم تتعايشي معاه✋✋✋✋✋✋   في ستات كل شهر …",
+   "الأربعاء 11 نوفمبر — 19:48",
+   97118,
+   2836
+  ],
+  [
+   "🚨 لو فاكرة إن التبويض لازم يحصل يوم 14 من الدورة؟ خلي بالك… المعلومة دي ممكن تخل…",
+   "الاثنين 9 نوفمبر — 17:29",
+   74077,
+   1367
+  ]
+ ],
+ "reels": [
+  [
+   "ألم الدورة اللي مش طبيعي",
+   "«مش كل ألم دورة طبيعي… الوجع ده ممكن يكون رسالة»",
+   "الأقوى تاريخيًا: 79,107 مشاهدة و2,255 تفاعل"
+  ],
+  [
+   "خرافة التبويض يوم 14",
+   "«لو فاكرة التبويض لازم يوم 14… المعلومة دي غلط»",
+   "39,048 مشاهدة — باترن تصحيح الخرافات"
+  ],
+  [
+   "إيه اللي بيحدد تكلفة الحقن؟",
+   "«الحقن بكام؟ السؤال نفسه غلط — الصح تسألي عن ده»",
+   "الفجوة الذهبية: أعلى سؤال عند كل المنافسين"
+  ],
+  [
+   "عضوة قالت: مخزوني 1…",
+   "«عضوة قالت: مخزون المبيض عندي 1، يعني الحمل مستحيل؟»",
+   "باترن أسئلة الجمهور — الأعلى تفاعلًا في النيتش"
+  ],
+  [
+   "أجنة ممتازة والحقن بيفشل؟",
+   "«أجنة ممتازة… والحقن فشل؟ فيه سبب مخفي»",
+   "نسخته الأولى 3,689 مشاهدة ومتصاعدة"
+  ],
+  [
+   "علامة الحمل خارج الرحم",
+   "«اختبار إيجابي وألم في ناحية واحدة؟ ما تستنيش»",
+   "2,218 مشاهدة — محتوى إنقاذي قابل للمشاركة"
+  ],
+  [
+   "جودة البويضات والعمر",
+   "«العمر بيأثر على البويضات… بس فيه حاجات في إيدك»",
+   "9,498 مشاهدة و138 تفاعل"
+  ],
+  [
+   "دورتك بتقل؟",
+   "«دورتك بقت نقط خفيفة والمغص موجود؟ دي علامة»",
+   "التصاقات الرحم: 9,429 مشاهدة و106 تفاعل"
+  ]
+ ],
+ "synced_at": "الخميس 3 ديسمبر 2026 — 01:04 بتوقيت القاهرة",
+ "verdict": "دخولان جديدان في النيتش: د. أحمد عبد الله (72,456 — زاوية خصوصية/قيم قوية) وعيادة شروق النعيمي من بغداد؛ Les Experts قفز +7.1% بعد حلقة الأحد. جلوريا وعبدالله الغزو خرجا من الخمسة الأوائل. دار الطب يشرح رحلة الحقن خطوة بخطوة في ريل، ورويال يروّج لهوك تحديد النوع — عنق الزجاجة عند نسل لسه التحويل: CTA ثابت + منشور مثبت + وتيرة نشر ثابتة.",
+ "version": 152,
+ "week": [
+  [
+   "السبت",
+   "ريل FAQ من أسئلة الجمهور (سلسلة «عضوة قالت») — موضوع ألم أو تبويض"
+  ],
+  [
+   "الأحد",
+   "ريل قصة حالة تعليمية (تشخيص غيّر الخطة) — من غير أي بيانات مريضة"
+  ],
+  [
+   "الاثنين",
+   "مراجعة تحليل المنافسين الأسبوعي (داخلي) + ريل تصحيح خرافة"
+  ],
+  [
+   "الثلاثاء 19:30",
+   "ريل الذروة الأول — أقوى موضوع مثبت (الألم) بهوك أول ثانيتين"
+  ],
+  [
+   "الأربعاء 22:00",
+   "ريل الذروة الثاني — FAQ الفشل والتكرار (ارتشاح/بطانة) بكلمة مفتاحية"
+  ],
+  [
+   "الخميس",
+   "بوست ثقة: جولة تجهيزات/فريق + تذكير بمواعيد الحجز"
+  ],
+  [
+   "الجمعة",
+   "يوم القياس: متابعون جدد + رسائل مؤهلة + أفضل ريل — وتجهيز أسبوع جديد"
+  ]
+ ]
+}
